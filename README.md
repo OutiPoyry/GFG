@@ -1,5 +1,7 @@
 # GFG
 
+These are only notes, not an actual readme file.
+
 A typical README file may include the following sections:
 
 1. Title
@@ -12,8 +14,7 @@ A typical README file may include the following sections:
 
 GitHub supports an extended version of markdown called *GitHub Flavored Markdown* (GFM) with extra features.
 
-1. Headings
-    - Formatted text: color etc
+1. Headings with formatted text
 2. Paragraphs
 3. Line breaks
 4. Text formatting, italic, bold, strikethrough
